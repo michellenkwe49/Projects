@@ -732,7 +732,7 @@ def render_governance_audit(df: pd.DataFrame, is_live: bool) -> None:
     with k1:
         storytelling_kpi("Admin Actions", len(st.session_state.get("audit_trail", [])), "Session event count", is_live)
     with k2:
-        storytelling_kpi("Privacy Level", "Masked", "GDPR Anonymization", is_live, "#2E7D32")
+        storytelling_kpi("Access Control", "3 roles", "bcrypt-protected login", is_live, "#2E7D32")
     with k3:
         storytelling_kpi("Integrity Score", f"{integrity_score}%", f"{val_desc} validation", is_live, val_c)
 

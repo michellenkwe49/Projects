@@ -3,6 +3,5 @@ numpy
 matplotlib
 seaborn
 scikit-learn
-streamlit
+streamlit>=1.37
 altair
-jupyter
